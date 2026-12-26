@@ -4,5 +4,6 @@ createApp(App).use(createPinia()).use(router).mount('#app')
 import AiPracticalWorkbench from './components/AiPracticalWorkbench.vue'
 const workbenchHost=document.createElement('div')
 workbenchHost.id='zhuatech-practical-workbench'
+workbenchHost.hidden=true
 document.body.appendChild(workbenchHost)
 createApp(AiPracticalWorkbench).mount(workbenchHost)
